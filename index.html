@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NotesNestLK</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loading-screen">
+  <div class="loading-indicator loader-dna" id="loader-2">
+    <div class="loading-title">NotesNestLK</div>
+    <div class="container-dna">
+      <div class="slice"></div><div class="slice"></div>
+      <div class="slice"></div><div class="slice"></div>
+      <div class="slice"></div><div class="slice"></div>
+    </div>
+  </div>
+  <div class="loading-indicator loader-heartbeat" id="loader-4">
+    <div class="loading-title">please wait</div>
+    <div class="loader-wave">
+      <svg xmlns="http://www.w3.org/2000/svg" width="550" height="210" viewBox="0 0 550 210">
+        <path d="m0,130.08h44.51c7.08-3.45,11.54-24.65,19.42-24.81s13.23,22.54,21.03,24.81c10.03,2.92,29.69-14.6,39.91-12.4,4.58.98,9.34,12.36,14.02,12.4,3.54.03,7.25-9.31,10.79-9.17,3.24.13,6.17,7.93,9.17,9.17s9.68-1.48,12.4,0c2.4,1.3,3.45,10.3,5.93,9.17,3.23-1.48,2.82-103.01,8.09-103.01,6.96,0,12.35,137.53,16.72,137.53,3.9,0-.09-36.61,8.49-43.69,3.41-2.81,13.69,1.93,17.66,0,7.17-3.49,11.72-24.71,19.69-25.08,8.62-.4,15.39,22.86,23.73,25.08,8.99,2.38,26.51-12.76,35.6-10.79,5.58,1.21,11.46,15.82,17.12,15.1,3.88-.49,4.87-12.59,8.76-12.94,3.01-.28,5.7,7.46,8.49,8.63s9.75-1.43,12.54,0,4.03,9.39,7.01,9.71c4.98.54,2.64-103.55,8.63-103.55,5.16,0,8.8,111.51,12.94,111.64,5.02.16,5.01-15.2,9.3-17.8s15.02,2.06,19.42,0c7.39-3.46,12.74-25.17,20.9-25.08,8.97.09,13.68,25.85,22.38,28.04,9.17,2.31,25.4-15.93,34.79-14.83,4.95.58,11.31,10.3,16.04,11.87h44.51" stroke-linejoin="round" stroke-width="2" fill="none" stroke="#DE6262"></path>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div id="main-content">
+  <div class="bg-particles">
+    <div class="particle" style="width:300px;height:300px;top:10%;left:5%;"></div>
+    <div class="particle" style="width:200px;height:200px;top:60%;right:10%;animation-delay:-5s;"></div>
+    <div class="particle" style="width:150px;height:150px;bottom:20%;left:20%;animation-delay:-10s;"></div>
+    <div class="particle" style="width:250px;height:250px;top:30%;right:20%;animation-delay:-15s;"></div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-flare hero-flare-1"></div>
+    <div class="hero-flare hero-flare-2"></div>
+    <div class="hero-flare hero-flare-3"></div>
+    <div class="hero-scanline"></div>
+
+    <button class="menu-btn" aria-label="Open menu" onclick="openmenuPopup()">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div id="menuPopup" class="menu-popup">
+      <div class="menu-popup-content">
+        <button class="close-btn" onclick="closeMenu()" aria-label="Close">&times;</button>
+        <button class="popup-btn" onclick="goTo('home')"><i class="fas fa-home"></i> Home</button>
+        <button class="popup-btn" onclick="goTo('features')"><i class="fas fa-star"></i> Features</button>
+        <button class="popup-btn" onclick="goTo('subjects')"><i class="fas fa-book"></i> Subjects</button>
+        <button class="popup-btn" onclick="goTo('how')"><i class="fas fa-list-ol"></i> How It Works</button>
+        <button class="popup-btn" onclick="goTo('stats')"><i class="fas fa-chart-bar"></i> Stats</button>
+        <button class="popup-btn" onclick="goTo('testimonials')"><i class="fas fa-comments"></i> Reviews</button>
+        <button class="popup-btn" onclick="goTo('faq')"><i class="fas fa-question-circle"></i> FAQ</button>
+        <button class="popup-btn ai-menu-btn" href="https://ais-pre-lppapym2f4gvtyqnjp4xca-232749878890.asia-east1.run.app"><i class="fas fa-robot"></i> AI Learn</button>
+      </div>
+    </div>
+
+    <div class="title-watermark" aria-hidden="true">NotesNestLK</div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">NotesNestLK</h1>
+      <p class="hero-subtitle">O/L &amp; A/L notes &amp; quizzes</p>
+      <div class="hero-btns">
+        <a href="#subjects" class="pill-btn" onclick="event.preventDefault();goTo('subjects')">O/L</a>
+        <a href="#subjects" class="pill-btn" onclick="event.preventDefault();goTo('subjects')">A/L</a>
+        <a href="https://ais-pre-lppapym2f4gvtyqnjp4xca-232749878890.asia-east1.run.app" class="ai-btn" onclick="">
+          <span class="sparkle"></span><span class="sparkle"></span>
+          <span class="sparkle"></span><span class="sparkle"></span>
+          <span class="ai-icon">&#10022;</span> AI Learn
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <span class="section-tag">Why NotesNestLK?</span>
+      <h2>Everything You Need to Ace Your Exams</h2>
+      <p>Built by Sri Lankan students, for Sri Lankan students</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card" data-aos>
+      <div class="card__border"></div>
+      <!-- BACK SIDE (Inside Content) -->
+      <div class="card-back">
+        <p>Got great notes, quizzes, or tutorials? Upload them in seconds and help fellow students across Sri Lanka prepare for O/L and A/L exams.</p>
+        <a href="#" class="card-link">Start sharing <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <!-- FRONT COVER -->
+      <div class="card-cover">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#6a11cb,#2575fc)"><i class="fas fa-upload"></i></div>
+        <h3>Share Your Knowledge</h3>
+      </div>
+      </div>
+
+      <div class="feature-card" data-aos>
+      <div class="card__border"></div>
+      <div class="card-back">
+        <p>Search thousands of free student-shared notes, past paper solutions, quizzes and tutorials tailored for Sri Lankan O/L &amp; A/L syllabi.</p>
+        <a href="#" class="card-link">Browse notes <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="card-cover">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#11998e,#38ef7d)"><i class="fas fa-search"></i></div>
+        <h3>Find What You Need Fast</h3>
+      </div>
+      </div>
+
+      <div class="feature-card" data-aos>
+      <div class="card__border"></div>
+      <div class="card-back">
+        <p>Stuck on a concept? Chat with our built-in AI helper for instant explanations, examples and exam tips in simple language — 24/7.</p>
+        <a href="https://ais-dev-lppapym2f4gvtyqnjp4xca-232749878890.asia-east1.run.app" class="card-link">Try AI Learn <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="card-cover">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#f7971e,#ffd200)"><i class="fas fa-robot"></i></div>
+        <h3>Ask Our AI Buddy</h3>
+      </div>
+      </div>
+
+      <div class="feature-card" data-aos>
+      <div class="card__border"></div>
+      <div class="card-back">
+        <p>Access a growing collection of O/L and A/L past papers with detailed model answers going back 10+ years — all subjects, all mediums.</p>
+        <a href="#" class="card-link">View papers <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="card-cover">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#c0392b,#e74c3c)"><i class="fas fa-file-alt"></i></div>
+        <h3>Past Papers Library</h3>
+      </div>
+      </div>
+
+      <div class="feature-card" data-aos>
+      <div class="card__border"></div>
+      <div class="card-back">
+        <p>Join thousands of Sri Lankan students — ask questions, share tips, form study groups and stay motivated together until exam day.</p>
+        <a href="#" class="card-link">Join community <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="card-cover">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)"><i class="fas fa-users"></i></div>
+        <h3>Student Community</h3>
+      </div>
+      </div>
+
+      <div class="feature-card" data-aos>
+      <div class="card__border"></div>
+      <div class="card-back">
+        <p>Fully mobile-optimized — study on the bus, at home or between classes. Download notes for offline reading even without internet.</p>
+        <a href="#" class="card-link">Get the app <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="card-cover">
+        <div class="feature-icon" style="background:linear-gradient(135deg,#0f3460,#533483)"><i class="fas fa-mobile-alt"></i></div>
+        <h3>Study Anywhere</h3>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECTS -->
+  <section class="subjects-section" id="subjects">
+    <div class="section-header">
+      <span class="section-tag">Browse by Subject</span>
+      <h2>All Subjects Covered</h2>
+      <p>O/L and A/L resources for every subject in the Sri Lankan curriculum</p>
+    </div>
+    <div class="subject-tabs">
+      <button class="tab-btn active" onclick="switchTab(this,'ol')">O/L Subjects</button>
+      <button class="tab-btn" onclick="switchTab(this,'al')">A/L Subjects</button>
+    </div>
+    <div class="subjects-grid" id="ol-subjects">
+      <div class="subject-card" style="--c:#3498db" onclick="window.location.href='subject.html?subject=mathematics'"><i class="fas fa-calculator"></i><span>Mathematics</span><small>320 notes</small></div>
+      <div class="subject-card" style="--c:#2ecc71" onclick="window.location.href='subject.html?subject=science'"><i class="fas fa-flask"></i><span>Science</span><small>218 notes</small></div>
+      <div class="subject-card" style="--c:#9b59b6" onclick="window.location.href='subject.html?subject=sinhala'"><i class="fas fa-book-open"></i><span>Sinhala</span><small>175 notes</small></div>
+      <div class="subject-card" style="--c:#e74c3c" onclick="window.location.href='subject.html?subject=english'"><i class="fas fa-language"></i><span>English</span><small>210 notes</small></div>
+      <div class="subject-card" style="--c:#f39c12" onclick="window.location.href='subject.html?subject=history'"><i class="fas fa-landmark"></i><span>History</span><small>140 notes</small></div>
+      <div class="subject-card" style="--c:#1abc9c" onclick="window.location.href='subject.html?subject=geography'"><i class="fas fa-leaf"></i><span>Geography</span><small>98 notes</small></div>
+      <div class="subject-card" style="--c:#e67e22" onclick="window.location.href='subject.html?subject=ict'"><i class="fas fa-desktop"></i><span>ICT</span><small>165 notes</small></div>
+      <div class="subject-card" style="--c:#16a085" onclick="window.location.href='subject.html?subject=art'"><i class="fas fa-paint-brush"></i><span>Art</span><small>72 notes</small></div>
+    </div>
+    <div class="subjects-grid hidden" id="al-subjects">
+      <div class="subject-card" style="--c:#8e44ad" onclick="window.location.href='subject.html?subject=physics'"><i class="fas fa-atom"></i><span>Physics</span><small>280 notes</small></div>
+      <div class="subject-card" style="--c:#27ae60" onclick="window.location.href='subject.html?subject=chemistry'"><i class="fas fa-vial"></i><span>Chemistry</span><small>255 notes</small></div>
+      <div class="subject-card" style="--c:#2980b9" onclick="window.location.href='subject.html?subject=biology'"><i class="fas fa-dna"></i><span>Biology</span><small>230 notes</small></div>
+      <div class="subject-card" style="--c:#c0392b" onclick="window.location.href='subject.html?subject=combined-maths'"><i class="fas fa-infinity"></i><span>Combined Maths</span><small>310 notes</small></div>
+      <div class="subject-card" style="--c:#d35400" onclick="window.location.href='subject.html?subject=economics'"><i class="fas fa-chart-line"></i><span>Economics</span><small>190 notes</small></div>
+      <div class="subject-card" style="--c:#2c3e50" onclick="window.location.href='subject.html?subject=business-studies'"><i class="fas fa-balance-scale"></i><span>Business Studies</span><small>160 notes</small></div>
+      <div class="subject-card" style="--c:#1abc9c" onclick="window.location.href='subject.html?subject=ict'"><i class="fas fa-laptop-code"></i><span>ICT</span><small>145 notes</small></div>
+      <div class="subject-card" style="--c:#7f8c8d" onclick="window.location.href='subject.html?subject=art'"><i class="fas fa-theater-masks"></i><span>Arts</span><small>88 notes</small></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-section" id="how">
+    <div class="section-header">
+      <span class="section-tag">Simple &amp; Fast</span>
+      <h2>How It Works</h2>
+      <p>Get started in under 60 seconds — no sign-up required to browse</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card" data-aos>
+        <div class="step-num">01</div>
+        <div class="step-icon"><i class="fas fa-search"></i></div>
+        <h3>Search or Browse</h3>
+        <p>Type your subject or topic in the search bar, or browse by O/L / A/L category to find exactly what you need.</p>
+      </div>
+      <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+      <div class="step-card" data-aos>
+        <div class="step-num">02</div>
+        <div class="step-icon"><i class="fas fa-eye"></i></div>
+        <h3>Preview &amp; Download</h3>
+        <p>Read the preview, check ratings and comments, then download notes as PDF or view online — completely free.</p>
+      </div>
+      <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+      <div class="step-card" data-aos>
+        <div class="step-num">03</div>
+        <div class="step-icon"><i class="fas fa-share-alt"></i></div>
+        <h3>Share Yours</h3>
+        <p>Have good notes? Upload in 3 clicks. Help the community and earn reputation points for every download.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section" id="stats">
+    <div class="stats-inner">
+      <div class="stat-item" data-aos>
+        <div class="stat-num" data-target="12400">0</div>
+        <div class="stat-label"><i class="fas fa-file-alt"></i> Notes Shared</div>
+      </div>
+      <div class="stat-item" data-aos>
+        <div class="stat-num" data-target="48000">0</div>
+        <div class="stat-label"><i class="fas fa-users"></i> Active Students</div>
+      </div>
+      <div class="stat-item" data-aos>
+        <div class="stat-num" data-target="25">0</div>
+        <div class="stat-label"><i class="fas fa-book"></i> Subjects Covered</div>
+      </div>
+      <div class="stat-item" data-aos>
+        <div class="stat-num" data-target="99">0</div>
+        <div class="stat-label"><i class="fas fa-smile"></i> % Free Forever</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="section-header">
+      <span class="section-tag">Student Reviews</span>
+      <h2>What Students Say</h2>
+      <p>Real feedback from real Sri Lankan students</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card" data-aos>
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>"The Combined Maths notes here literally saved my A/L. I found past paper solutions I could not find anywhere else. 10/10 would recommend!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#6a11cb,#2575fc)">K</div>
+          <div><strong>Kavinda R.</strong><small>A/L Student &middot; Kandy</small></div>
+        </div>
+      </div>
+      <div class="testi-card" data-aos>
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>"I uploaded my Chemistry notes and got 200+ downloads in a week! The AI buddy also helped me understand organic reactions so clearly."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#11998e,#38ef7d)">D</div>
+          <div><strong>Dilini F.</strong><small>A/L Student &middot; Colombo</small></div>
+        </div>
+      </div>
+      <div class="testi-card" data-aos>
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+        <p>"Finally a local platform that has notes for Sinhala medium students! The O/L Science notes here are so much better than anything on YouTube."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#f7971e,#ffd200)">A</div>
+          <div><strong>Amal J.</strong><small>O/L Student &middot; Galle</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI SECTION -->
+  <section class="ai-section" id="ai">
+    <div class="ai-section-inner">
+      <div class="ai-section-text">
+        <span class="section-tag">Powered by AI</span>
+        <h2>Meet Your AI Study Buddy</h2>
+        <p>Ask anything — get instant, clear explanations tailored for O/L and A/L students. No more waiting for a tutor.</p>
+        <ul class="ai-feature-list">
+          <li><i class="fas fa-check-circle"></i> Explains concepts in simple Sinhala or English</li>
+          <li><i class="fas fa-check-circle"></i> Generates practice questions on demand</li>
+          <li><i class="fas fa-check-circle"></i> Breaks down past paper solutions step by step</li>
+          <li><i class="fas fa-check-circle"></i> Available 24/7 — even at midnight before your exam</li>
+        </ul>
+        <a href="https://ais-pre-lppapym2f4gvtyqnjp4xca-232749878890.asia-east1.run.app" class="ai-cta-btn">
+          <span class="sparkle"></span><span class="sparkle"></span><span class="sparkle"></span>
+          <span class="ai-icon">&#10022;</span> Try AI Learn Free
+        </a>
+      </div>
+      <div class="ai-chat-mockup">
+        <div class="chat-header"><i class="fas fa-robot"></i> AI Study Buddy <span class="online-dot"></span></div>
+        <div class="chat-messages">
+          <div class="chat-msg user">What is Newton's second law?</div>
+          <div class="chat-msg bot">
+            <strong>Newton's Second Law</strong> states that the net force on an object equals its mass times acceleration:<br><br>
+            <code>F = ma</code><br><br>
+            If a 5 kg book is pushed with 20 N of force, its acceleration is <strong>4 m/s&sup2;</strong>.
+          </div>
+          <div class="chat-msg user">Give me a practice question</div>
+          <div class="chat-msg bot">A car of mass 1200 kg accelerates from rest to 20 m/s in 8 seconds. Calculate the net force acting on it. &#9999;&#65039;</div>
+        </div>
+        <div class="chat-input-mock"><span>Ask anything...</span><button><i class="fas fa-paper-plane"></i></button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="section-header">
+      <span class="section-tag">Got Questions?</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Everything you need to know about NotesNestLK</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Is NotesNestLK completely free? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-a">Yes! Browsing, downloading and uploading notes is 100% free. We will never charge students for access to study materials.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Can I upload notes in Sinhala or Tamil? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-a">Absolutely. We fully support Sinhala, Tamil and English content. Upload in any language — we serve all Sri Lankan students equally.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How do I know the notes are accurate? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-a">Notes are rated and reviewed by the community. Highly rated content is verified by senior students and teachers. Always cross-check important facts.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What subjects are available? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-a">We cover all major O/L and A/L subjects: Mathematics, Science, Physics, Chemistry, Biology, English, Sinhala, Tamil, ICT, Commerce, and more.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="open('https://ais-pre-lppapym2f4gvtyqnjp4xca-232749878890.asia-east1.run.app')">How does the AI buddy work? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-a">Our AI is trained on Sri Lankan curriculum content. Type your question and it will explain concepts, generate practice questions and break down past paper answers instantly.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">&#10022; NotesNestLK</div>
+        <p>Sri Lanka's free student resource hub — built with &#10084;&#65039; for O/L &amp; A/L students everywhere.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <a href="#">O/L Notes</a><a href="#">A/L Notes</a>
+        <a href="#">Past Papers</a><a href="#">Quizzes</a><a href="#">AI Learn</a>
+      </div>
+      <div class="footer-links">
+        <h4>Subjects</h4>
+        <a href="#">Mathematics</a><a href="#">Science / Physics</a>
+        <a href="#">Chemistry</a><a href="#">Biology</a><a href="#">English &amp; Sinhala</a>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="#">About Us</a><a href="#">Contact</a>
+        <a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Upload Guidelines</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 NotesNestLK &middot; Colombo, Sri Lanka &middot; All resources free forever &#127473;&#127472;</span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
